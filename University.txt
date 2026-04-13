@@ -1,0 +1,5 @@
+1001,Juan Perez,False,190.5479928s,
+1002,Ana Gomez,False,0s,
+1003,Carlos Ruiz,False,0s,
+1004,Juan Perez,True,0s,2026-04-07 09:29:47.4336174 UTC
+2005,Ana Gomez,True,0s,2026-04-07 09:30:25.0096577 UTC
